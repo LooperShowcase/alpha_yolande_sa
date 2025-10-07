@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Dogs</title>
+<style>
+/* General Styles */
+body {
+    background-color: rgb(151, 202, 204);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 20px 0;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Navbar */
+ul#navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+#navbar li {
+    float: left;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+li a:hover {
+    background-color: #111;
+}
+
+/* About Section */
+#dogsdiv {
+    background-color: rgb(196, 61, 61);
+    margin: 20px auto;
+    width: 90%;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Dog Cards */
+#adoptionDogs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px;
+    gap: 20px;
+}
+
+#adoptionDogs div {
+    border-radius: 10px;
+    padding: 10px;
+    width: 220px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+#adoptionDogs div:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Individual Dog Colors */
+#dog1 { background-color: rgb(233, 55, 55); }
+#dog2 { background-color: rgb(144, 217, 230); color: black; }
+#dog3 { background-color: rgb(53, 199, 65); }
+#dog4 { background-color: rgb(46, 63, 81); }
+
+/* Animations */
+@keyframes fadeIn {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+/* Contact Form */
+form {
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 2s ease-in;
+}
+
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: rgb(196, 61, 61);
+    transform: scale(1.02);
+}
+
+input[type="submit"] {
+    background-color: rgb(196, 61, 61);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: rgb(233, 55, 55);
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+ <ul id="navbar">
+      <li><a class="active" href="index.html">Dogs</a></li>
+      <li>
+        <a href="TypesOfDogs.html">Types of dogs</a>
+      </li>
+      <li><a href="adoption.html">adoption</a></li>
+      <li><a href="form.html">form</a></li>
+    </ul>   
+
+<h2>Contact Us</h2>
+<div>
+    <form action="submit_form.php" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</div>
+
+</body>
+</html>

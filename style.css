@@ -1,0 +1,96 @@
+#dogsdiv
+{
+    background-color: rgb(196, 61, 61);
+}
+
+#dog1
+{
+    background-color: rgb(233, 55, 55);
+    width: 25%;
+    border-radius: 10px;
+    padding: 5px;
+}
+#dog2
+{
+    background-color: rgb(144, 217, 230);
+    width: 25%;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+
+#dog3
+{
+    background-color: rgb(53, 199, 65);
+    width: 25%;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#dog4
+{
+    background-color: rgb(46, 63, 81);
+    width: 25%;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#dog5
+{
+        background-color: rgb(46, 81, 48);
+        width: 25%;
+        border-radius: 10px;
+        padding: 5px;
+    }
+
+
+ul#navbar {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #333;
+    }
+
+    #navbar li {
+      float: left;
+    }
+
+    li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    }
+
+    li a:hover {
+    background-color: #111;
+    }
+
+
+
+#adoptionDogs
+{
+    display: flex;
+
+}
+
+div
+{
+    margin: 10px;
+}
+
+body{background-color: rgb(151, 202, 204);}
+h1
+{
+
+
+    background-color: aquamarine;
+}
+
+
+#DTypes
+{
+    display: flex;
+}
